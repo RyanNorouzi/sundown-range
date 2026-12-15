@@ -1,0 +1,455 @@
+{
+ "note": "All assets CC0 from polyhaven.com",
+ "assets": {
+  "asphalt_02": {
+   "kind": "tex",
+   "files": [
+    "tex/asphalt_02_d.jpg",
+    "tex/asphalt_02_n.jpg",
+    "tex/asphalt_02_r.jpg"
+   ],
+   "bytes": 1045891,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/asphalt_02",
+   "license": "CC0"
+  },
+  "fire_hydrant": {
+   "kind": "model",
+   "files": [
+    "models/fire_hydrant.glb"
+   ],
+   "bytes": 191876,
+   "px": 512,
+   "source": "https://polyhaven.com/a/fire_hydrant",
+   "license": "CC0"
+  },
+  "factory_brick": {
+   "kind": "tex",
+   "files": [
+    "tex/factory_brick_d.jpg",
+    "tex/factory_brick_n.jpg",
+    "tex/factory_brick_r.jpg"
+   ],
+   "bytes": 943349,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/factory_brick",
+   "license": "CC0"
+  },
+  "concrete_wall_008": {
+   "kind": "tex",
+   "files": [
+    "tex/concrete_wall_008_d.jpg",
+    "tex/concrete_wall_008_n.jpg",
+    "tex/concrete_wall_008_r.jpg"
+   ],
+   "bytes": 315121,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/concrete_wall_008",
+   "license": "CC0"
+  },
+  "stone_block_wall": {
+   "kind": "tex",
+   "files": [
+    "tex/stone_block_wall_d.jpg",
+    "tex/stone_block_wall_n.jpg",
+    "tex/stone_block_wall_r.jpg"
+   ],
+   "bytes": 634132,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/stone_block_wall",
+   "license": "CC0"
+  },
+  "white_stucco": {
+   "kind": "tex",
+   "files": [
+    "tex/white_stucco_d.jpg",
+    "tex/white_stucco_n.jpg",
+    "tex/white_stucco_r.jpg"
+   ],
+   "bytes": 379858,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/white_stucco",
+   "license": "CC0"
+  },
+  "tarred_gravel": {
+   "kind": "tex",
+   "files": [
+    "tex/tarred_gravel_d.jpg",
+    "tex/tarred_gravel_n.jpg",
+    "tex/tarred_gravel_r.jpg"
+   ],
+   "bytes": 747863,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/tarred_gravel",
+   "license": "CC0"
+  },
+  "corrugated_iron_02": {
+   "kind": "tex",
+   "files": [
+    "tex/corrugated_iron_02_d.jpg",
+    "tex/corrugated_iron_02_n.jpg",
+    "tex/corrugated_iron_02_r.jpg"
+   ],
+   "bytes": 100384,
+   "px": 512,
+   "source": "https://polyhaven.com/a/corrugated_iron_02",
+   "license": "CC0"
+  },
+  "clean_asphalt": {
+   "kind": "tex",
+   "files": [
+    "tex/clean_asphalt_d.jpg",
+    "tex/clean_asphalt_n.jpg",
+    "tex/clean_asphalt_r.jpg"
+   ],
+   "bytes": 468195,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/clean_asphalt",
+   "license": "CC0"
+  },
+  "asphalt_04": {
+   "kind": "tex",
+   "files": [
+    "tex/asphalt_04_d.jpg",
+    "tex/asphalt_04_n.jpg",
+    "tex/asphalt_04_r.jpg"
+   ],
+   "bytes": 639965,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/asphalt_04",
+   "license": "CC0"
+  },
+  "concrete_pavement": {
+   "kind": "tex",
+   "files": [
+    "tex/concrete_pavement_d.jpg",
+    "tex/concrete_pavement_n.jpg",
+    "tex/concrete_pavement_r.jpg"
+   ],
+   "bytes": 793292,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/concrete_pavement",
+   "license": "CC0"
+  },
+  "leafy_grass": {
+   "kind": "tex",
+   "files": [
+    "tex/leafy_grass_d.jpg",
+    "tex/leafy_grass_n.jpg",
+    "tex/leafy_grass_r.jpg"
+   ],
+   "bytes": 1162973,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/leafy_grass",
+   "license": "CC0"
+  },
+  "floor_pavement": {
+   "kind": "tex",
+   "files": [
+    "tex/floor_pavement_d.jpg",
+    "tex/floor_pavement_n.jpg",
+    "tex/floor_pavement_r.jpg"
+   ],
+   "bytes": 455243,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/floor_pavement",
+   "license": "CC0"
+  },
+  "metal_trash_can": {
+   "kind": "model",
+   "files": [
+    "models/metal_trash_can.glb"
+   ],
+   "bytes": 283192,
+   "px": 512,
+   "source": "https://polyhaven.com/a/metal_trash_can",
+   "license": "CC0"
+  },
+  "trashbag": {
+   "kind": "model",
+   "files": [
+    "models/trashbag.glb"
+   ],
+   "bytes": 51144,
+   "px": 256,
+   "source": "https://polyhaven.com/a/trashbag",
+   "license": "CC0"
+  },
+  "utility_box_02": {
+   "kind": "model",
+   "files": [
+    "models/utility_box_02.glb"
+   ],
+   "bytes": 89976,
+   "px": 512,
+   "source": "https://polyhaven.com/a/utility_box_02",
+   "license": "CC0"
+  },
+  "water_manhole_cover": {
+   "kind": "model",
+   "files": [
+    "models/water_manhole_cover.glb"
+   ],
+   "bytes": 122840,
+   "px": 512,
+   "source": "https://polyhaven.com/a/water_manhole_cover",
+   "license": "CC0"
+  },
+  "concrete_road_barrier_02": {
+   "kind": "model",
+   "files": [
+    "models/concrete_road_barrier_02.glb"
+   ],
+   "bytes": 144672,
+   "px": 512,
+   "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+   "license": "CC0"
+  },
+  "CoffeeCart_01": {
+   "kind": "model",
+   "files": [
+    "models/CoffeeCart_01.glb"
+   ],
+   "bytes": 262748,
+   "px": 512,
+   "source": "https://polyhaven.com/a/CoffeeCart_01",
+   "license": "CC0"
+  },
+  "plastic_crate_02": {
+   "kind": "model",
+   "files": [
+    "models/plastic_crate_02.glb"
+   ],
+   "bytes": 54576,
+   "px": 256,
+   "source": "https://polyhaven.com/a/plastic_crate_02",
+   "license": "CC0"
+  },
+  "wooden_crate_02": {
+   "kind": "model",
+   "files": [
+    "models/wooden_crate_02.glb"
+   ],
+   "bytes": 48824,
+   "px": 256,
+   "source": "https://polyhaven.com/a/wooden_crate_02",
+   "license": "CC0"
+  },
+  "cardboard_box_01": {
+   "kind": "model",
+   "files": [
+    "models/cardboard_box_01.glb"
+   ],
+   "bytes": 45528,
+   "px": 256,
+   "source": "https://polyhaven.com/a/cardboard_box_01",
+   "license": "CC0"
+  },
+  "WetFloorSign_01": {
+   "kind": "model",
+   "files": [
+    "models/WetFloorSign_01.glb"
+   ],
+   "bytes": 22424,
+   "px": 256,
+   "source": "https://polyhaven.com/a/WetFloorSign_01",
+   "license": "CC0"
+  },
+  "cement_bag": {
+   "kind": "model",
+   "files": [
+    "models/cement_bag.glb"
+   ],
+   "bytes": 24256,
+   "px": 256,
+   "source": "https://polyhaven.com/a/cement_bag",
+   "license": "CC0"
+  },
+  "exterior_aircon_unit": {
+   "kind": "model",
+   "files": [
+    "models/exterior_aircon_unit.glb"
+   ],
+   "bytes": 404472,
+   "px": 512,
+   "source": "https://polyhaven.com/a/exterior_aircon_unit",
+   "license": "CC0"
+  },
+  "modular_chainlink_fence": {
+   "kind": "model",
+   "files": [
+    "models/modular_chainlink_fence.glb"
+   ],
+   "bytes": 550928,
+   "px": 512,
+   "source": "https://polyhaven.com/a/modular_chainlink_fence",
+   "license": "CC0"
+  },
+  "modular_industrial_pipes_01": {
+   "kind": "model",
+   "files": [
+    "models/modular_industrial_pipes_01.glb"
+   ],
+   "bytes": 311132,
+   "px": 512,
+   "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+   "license": "CC0"
+  },
+  "security_light": {
+   "kind": "model",
+   "files": [
+    "models/security_light.glb"
+   ],
+   "bytes": 128860,
+   "px": 512,
+   "source": "https://polyhaven.com/a/security_light",
+   "license": "CC0"
+  },
+  "rollershutter_door": {
+   "kind": "model",
+   "files": [
+    "models/rollershutter_door.glb"
+   ],
+   "bytes": 87628,
+   "px": 512,
+   "source": "https://polyhaven.com/a/rollershutter_door",
+   "license": "CC0"
+  },
+  "utility_box_01": {
+   "kind": "model",
+   "files": [
+    "models/utility_box_01.glb"
+   ],
+   "bytes": 74220,
+   "px": 512,
+   "source": "https://polyhaven.com/a/utility_box_01",
+   "license": "CC0"
+  },
+  "garage_floor": {
+   "kind": "tex",
+   "files": [
+    "tex/garage_floor_d.jpg",
+    "tex/garage_floor_n.jpg",
+    "tex/garage_floor_r.jpg"
+   ],
+   "bytes": 390101,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/garage_floor",
+   "license": "CC0"
+  },
+  "marble_tiles": {
+   "kind": "tex",
+   "files": [
+    "tex/marble_tiles_d.jpg",
+    "tex/marble_tiles_n.jpg",
+    "tex/marble_tiles_r.jpg"
+   ],
+   "bytes": 684812,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/marble_tiles",
+   "license": "CC0"
+  },
+  "square_tiles_02": {
+   "kind": "tex",
+   "files": [
+    "tex/square_tiles_02_d.jpg",
+    "tex/square_tiles_02_n.jpg",
+    "tex/square_tiles_02_r.jpg"
+   ],
+   "bytes": 141760,
+   "px": 512,
+   "source": "https://polyhaven.com/a/square_tiles_02",
+   "license": "CC0"
+  },
+  "CashRegister_01": {
+   "kind": "model",
+   "files": [
+    "models/CashRegister_01.glb"
+   ],
+   "bytes": 220272,
+   "px": 512,
+   "source": "https://polyhaven.com/a/CashRegister_01",
+   "license": "CC0"
+  },
+  "tire_pump": {
+   "kind": "model",
+   "files": [
+    "models/tire_pump.glb"
+   ],
+   "bytes": 112076,
+   "px": 512,
+   "source": "https://polyhaven.com/a/tire_pump",
+   "license": "CC0"
+  },
+  "propane_tank": {
+   "kind": "model",
+   "files": [
+    "models/propane_tank.glb"
+   ],
+   "bytes": 119732,
+   "px": 512,
+   "source": "https://polyhaven.com/a/propane_tank",
+   "license": "CC0"
+  },
+  "metal_jerrycan": {
+   "kind": "model",
+   "files": [
+    "models/metal_jerrycan.glb"
+   ],
+   "bytes": 212416,
+   "px": 512,
+   "source": "https://polyhaven.com/a/metal_jerrycan",
+   "license": "CC0"
+  },
+  "oil_tin": {
+   "kind": "model",
+   "files": [
+    "models/oil_tin.glb"
+   ],
+   "bytes": 104528,
+   "px": 512,
+   "source": "https://polyhaven.com/a/oil_tin",
+   "license": "CC0"
+  },
+  "potted_plant_01": {
+   "kind": "model",
+   "files": [
+    "models/potted_plant_01.glb"
+   ],
+   "bytes": 1283776,
+   "px": 512,
+   "source": "https://polyhaven.com/a/potted_plant_01",
+   "license": "CC0"
+  },
+  "bar_chair_round_01": {
+   "kind": "model",
+   "files": [
+    "models/bar_chair_round_01.glb"
+   ],
+   "bytes": 378916,
+   "px": 512,
+   "source": "https://polyhaven.com/a/bar_chair_round_01",
+   "license": "CC0"
+  },
+  "modern_arm_chair_01": {
+   "kind": "model",
+   "files": [
+    "models/modern_arm_chair_01.glb"
+   ],
+   "bytes": 139016,
+   "px": 512,
+   "source": "https://polyhaven.com/a/modern_arm_chair_01",
+   "license": "CC0"
+  },
+  "old_tyre": {
+   "kind": "model",
+   "files": [
+    "models/old_tyre.glb"
+   ],
+   "bytes": 119948,
+   "px": 512,
+   "source": "https://polyhaven.com/a/old_tyre",
+   "license": "CC0"
+  }
+ }
+}
