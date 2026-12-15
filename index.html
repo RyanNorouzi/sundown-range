@@ -5332,6 +5332,9 @@ gl_Position.z = min(gl_Position.z, gl_Position.w * 0.999995);`)),o.fragmentShade
           #endif
           col = mix(c2, mix(pil, vec3(0.06), avg), far2);
           gEmit = mix(ins * mix(gl, 1.0, stick), shopTone * lit2 * 0.5 * avg, far2);
+          // by day the sky's reflection on the glass washed the shop out: brighter inside, a less mirror-like pane
+          gEmit *= 1.0 + 0.9 * uDay * (1.0 - far2);
+          gGMetal = mix(0.25, 0.1, uDay);
           gGlass = mix(gl, avg, far2);
           gBump *= 1.0 - far2;
         } else if (style < 0.5 || (style > 2.5 && style < 3.5)) {
