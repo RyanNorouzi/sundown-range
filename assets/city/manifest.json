@@ -862,6 +862,270 @@
    "px": 512,
    "source": "https://polyhaven.com/a/hand_truck",
    "license": "CC0"
+  },
+  "hessian_230": {
+   "kind": "tex",
+   "files": [
+    "tex/hessian_230_d.jpg",
+    "tex/hessian_230_n.jpg",
+    "tex/hessian_230_r.jpg"
+   ],
+   "bytes": 911083,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/hessian_230",
+   "license": "CC0"
+  },
+  "concrete_floor_worn_001": {
+   "kind": "tex",
+   "files": [
+    "tex/concrete_floor_worn_001_d.jpg",
+    "tex/concrete_floor_worn_001_n.jpg",
+    "tex/concrete_floor_worn_001_r.jpg"
+   ],
+   "bytes": 364544,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "license": "CC0"
+  },
+  "damaged_concrete_floor_02": {
+   "kind": "tex",
+   "files": [
+    "tex/damaged_concrete_floor_02_d.jpg",
+    "tex/damaged_concrete_floor_02_n.jpg",
+    "tex/damaged_concrete_floor_02_r.jpg"
+   ],
+   "bytes": 287211,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/damaged_concrete_floor_02",
+   "license": "CC0"
+  },
+  "rusty_metal_02": {
+   "kind": "tex",
+   "files": [
+    "tex/rusty_metal_02_d.jpg",
+    "tex/rusty_metal_02_n.jpg",
+    "tex/rusty_metal_02_r.jpg"
+   ],
+   "bytes": 482134,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/rusty_metal_02",
+   "license": "CC0"
+  },
+  "worn_planks": {
+   "kind": "tex",
+   "files": [
+    "tex/worn_planks_d.jpg",
+    "tex/worn_planks_n.jpg",
+    "tex/worn_planks_r.jpg"
+   ],
+   "bytes": 560361,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/worn_planks",
+   "license": "CC0"
+  },
+  "concrete_slab_wall": {
+   "kind": "tex",
+   "files": [
+    "tex/concrete_slab_wall_d.jpg",
+    "tex/concrete_slab_wall_n.jpg",
+    "tex/concrete_slab_wall_r.jpg"
+   ],
+   "bytes": 354591,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/concrete_slab_wall",
+   "license": "CC0"
+  },
+  "green_metal_rust": {
+   "kind": "tex",
+   "files": [
+    "tex/green_metal_rust_d.jpg",
+    "tex/green_metal_rust_n.jpg",
+    "tex/green_metal_rust_r.jpg"
+   ],
+   "bytes": 202688,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/green_metal_rust",
+   "license": "CC0"
+  },
+  "Barrel_01": {
+   "kind": "model",
+   "files": [
+    "models/Barrel_01.glb"
+   ],
+   "bytes": 126296,
+   "px": 512,
+   "source": "https://polyhaven.com/a/Barrel_01",
+   "license": "CC0"
+  },
+  "barrel_03": {
+   "kind": "model",
+   "files": [
+    "models/barrel_03.glb"
+   ],
+   "bytes": 93132,
+   "px": 512,
+   "source": "https://polyhaven.com/a/barrel_03",
+   "license": "CC0"
+  },
+  "steel_frame_shelves_01": {
+   "kind": "model",
+   "files": [
+    "models/steel_frame_shelves_01.glb"
+   ],
+   "bytes": 80072,
+   "px": 512,
+   "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+   "license": "CC0"
+  },
+  "portable_generator": {
+   "kind": "model",
+   "files": [
+    "models/portable_generator.glb"
+   ],
+   "bytes": 382956,
+   "px": 512,
+   "source": "https://polyhaven.com/a/portable_generator",
+   "license": "CC0"
+  },
+  "power_box_01": {
+   "kind": "model",
+   "files": [
+    "models/power_box_01.glb"
+   ],
+   "bytes": 244324,
+   "px": 512,
+   "source": "https://polyhaven.com/a/power_box_01",
+   "license": "CC0"
+  },
+  "can_rusted": {
+   "kind": "model",
+   "files": [
+    "models/can_rusted.glb"
+   ],
+   "bytes": 127612,
+   "px": 512,
+   "source": "https://polyhaven.com/a/can_rusted",
+   "license": "CC0"
+  },
+  "metal_jerrycan_green": {
+   "kind": "model",
+   "files": [
+    "models/metal_jerrycan_green.glb"
+   ],
+   "bytes": 179004,
+   "px": 512,
+   "source": "https://polyhaven.com/a/metal_jerrycan_green",
+   "license": "CC0"
+  },
+  "pipe_wrench": {
+   "kind": "model",
+   "files": [
+    "models/pipe_wrench.glb"
+   ],
+   "bytes": 207240,
+   "px": 512,
+   "source": "https://polyhaven.com/a/pipe_wrench",
+   "license": "CC0"
+  },
+  "screwdriver": {
+   "kind": "model",
+   "files": [
+    "models/screwdriver.glb"
+   ],
+   "bytes": 83316,
+   "px": 512,
+   "source": "https://polyhaven.com/a/screwdriver",
+   "license": "CC0"
+  },
+  "hanging_industrial_lamp": {
+   "kind": "model",
+   "files": [
+    "models/hanging_industrial_lamp.glb"
+   ],
+   "bytes": 215184,
+   "px": 512,
+   "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "license": "CC0"
+  },
+  "industrial_caged_sconce": {
+   "kind": "model",
+   "files": [
+    "models/industrial_caged_sconce.glb"
+   ],
+   "bytes": 341244,
+   "px": 512,
+   "source": "https://polyhaven.com/a/industrial_caged_sconce",
+   "license": "CC0"
+  },
+  "mounted_fluorescent_lights": {
+   "kind": "model",
+   "files": [
+    "models/mounted_fluorescent_lights.glb"
+   ],
+   "bytes": 160864,
+   "px": 512,
+   "source": "https://polyhaven.com/a/mounted_fluorescent_lights",
+   "license": "CC0"
+  },
+  "portable_searchlight": {
+   "kind": "model",
+   "files": [
+    "models/portable_searchlight.glb"
+   ],
+   "bytes": 157108,
+   "px": 512,
+   "source": "https://polyhaven.com/a/portable_searchlight",
+   "license": "CC0"
+  },
+  "plastic_jerrycan": {
+   "kind": "model",
+   "files": [
+    "models/plastic_jerrycan.glb"
+   ],
+   "bytes": 166584,
+   "px": 512,
+   "source": "https://polyhaven.com/a/plastic_jerrycan",
+   "license": "CC0"
+  },
+  "combination_wrench": {
+   "kind": "model",
+   "files": [
+    "models/combination_wrench.glb"
+   ],
+   "bytes": 64568,
+   "px": 512,
+   "source": "https://polyhaven.com/a/combination_wrench",
+   "license": "CC0"
+  },
+  "crowbar_01": {
+   "kind": "model",
+   "files": [
+    "models/crowbar_01.glb"
+   ],
+   "bytes": 70576,
+   "px": 512,
+   "source": "https://polyhaven.com/a/crowbar_01",
+   "license": "CC0"
+  },
+  "vintage_telephone_wall_clock": {
+   "kind": "model",
+   "files": [
+    "models/vintage_telephone_wall_clock.glb"
+   ],
+   "bytes": 218456,
+   "px": 512,
+   "source": "https://polyhaven.com/a/vintage_telephone_wall_clock",
+   "license": "CC0"
+  },
+  "metal_stool_02": {
+   "kind": "model",
+   "files": [
+    "models/metal_stool_02.glb"
+   ],
+   "bytes": 147424,
+   "px": 512,
+   "source": "https://polyhaven.com/a/metal_stool_02",
+   "license": "CC0"
   }
  }
 }
