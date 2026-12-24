@@ -1,0 +1,205 @@
+{
+ "about": "Processed by tools/people/ (morphed, fitted to the game rig, reduced, recoloured).",
+ "from": {
+  "core": {
+   "source": "https://github.com/makehumancommunity/makehuman",
+   "licence": "CC0 1.0 (LICENSE.ASSETS.md: base mesh, targets, rig)"
+  },
+  "pack": {
+   "source": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+   "page": "https://github.com/makehumancommunity/makehuman-static-website (content/Assets/AssetPacks/makehuman_system_assets.md)",
+   "licence": "CC0 1.0 (every asset file used says so itself)"
+  },
+  "own": {
+   "source": "made for this game (tools/people/textures.py, kits.mjs)",
+   "licence": "own work"
+  }
+ },
+ "totalBytes": 6759956,
+ "files": {
+  "c01.webp": {
+   "bytes": 89244,
+   "from": "pack"
+  },
+  "c05.webp": {
+   "bytes": 62212,
+   "from": "pack"
+  },
+  "c06.webp": {
+   "bytes": 45032,
+   "from": "pack"
+  },
+  "d_cordura.jpg": {
+   "bytes": 150904,
+   "from": "own"
+  },
+  "d_denim.jpg": {
+   "bytes": 120803,
+   "from": "own"
+  },
+  "d_fur.jpg": {
+   "bytes": 94381,
+   "from": "own"
+  },
+  "d_knit.jpg": {
+   "bytes": 134902,
+   "from": "own"
+  },
+  "d_leather.jpg": {
+   "bytes": 143639,
+   "from": "own"
+  },
+  "d_pore.jpg": {
+   "bytes": 148652,
+   "from": "own"
+  },
+  "d_twill.jpg": {
+   "bytes": 100432,
+   "from": "own"
+  },
+  "d_worn.jpg": {
+   "bytes": 64036,
+   "from": "own"
+  },
+  "decal.webp": {
+   "bytes": 93660,
+   "from": "own"
+  },
+  "fcas.webp": {
+   "bytes": 49704,
+   "from": "pack"
+  },
+  "feleg.webp": {
+   "bytes": 8368,
+   "from": "pack"
+  },
+  "fshort.webp": {
+   "bytes": 97864,
+   "from": "pack"
+  },
+  "h_amari.webp": {
+   "bytes": 191230,
+   "from": "pack"
+  },
+  "h_cole.webp": {
+   "bytes": 178484,
+   "from": "pack"
+  },
+  "h_dario.webp": {
+   "bytes": 180070,
+   "from": "pack"
+  },
+  "h_erin.webp": {
+   "bytes": 60022,
+   "from": "pack"
+  },
+  "h_isaac.webp": {
+   "bytes": 212960,
+   "from": "pack"
+  },
+  "h_jun.webp": {
+   "bytes": 153564,
+   "from": "pack"
+  },
+  "h_mason.webp": {
+   "bytes": 195358,
+   "from": "pack"
+  },
+  "h_mei.webp": {
+   "bytes": 50098,
+   "from": "pack"
+  },
+  "h_nia.webp": {
+   "bytes": 83370,
+   "from": "pack"
+  },
+  "h_rosa.webp": {
+   "bytes": 62590,
+   "from": "pack"
+  },
+  "h_tomas.webp": {
+   "bytes": 202252,
+   "from": "pack"
+  },
+  "h_walt.webp": {
+   "bytes": 234952,
+   "from": "pack"
+  },
+  "hairA.webp": {
+   "bytes": 292254,
+   "from": "pack"
+  },
+  "hairB.webp": {
+   "bytes": 159974,
+   "from": "pack"
+  },
+  "n_c01.jpg": {
+   "bytes": 142352,
+   "from": "pack"
+  },
+  "n_c05.jpg": {
+   "bytes": 115942,
+   "from": "pack"
+  },
+  "n_c06.jpg": {
+   "bytes": 102240,
+   "from": "pack"
+  },
+  "n_fcas.jpg": {
+   "bytes": 91683,
+   "from": "pack"
+  },
+  "n_feleg.jpg": {
+   "bytes": 76734,
+   "from": "pack"
+  },
+  "n_fshort.jpg": {
+   "bytes": 93053,
+   "from": "pack"
+  },
+  "n_shoes.jpg": {
+   "bytes": 199434,
+   "from": "pack"
+  },
+  "p_camo.webp": {
+   "bytes": 31104,
+   "from": "own"
+  },
+  "p_camoDark.webp": {
+   "bytes": 20040,
+   "from": "own"
+  },
+  "p_check.webp": {
+   "bytes": 32898,
+   "from": "own"
+  },
+  "p_plaid.webp": {
+   "bytes": 2620,
+   "from": "own"
+  },
+  "people.bin": {
+   "bytes": 1906431,
+   "from": "core+pack+own"
+  },
+  "shoes.webp": {
+   "bytes": 148992,
+   "from": "pack"
+  },
+  "skin_f.webp": {
+   "bytes": 30120,
+   "from": "pack"
+  },
+  "skin_ink.webp": {
+   "bytes": 30322,
+   "from": "pack"
+  },
+  "skin_m.webp": {
+   "bytes": 25710,
+   "from": "pack"
+  },
+  "suit.webp": {
+   "bytes": 49270,
+   "from": "pack"
+  }
+ }
+}

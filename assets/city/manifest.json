@@ -1126,6 +1126,50 @@
    "px": 512,
    "source": "https://polyhaven.com/a/metal_stool_02",
    "license": "CC0"
+  },
+  "gravelly_sand": {
+   "kind": "tex",
+   "files": [
+    "tex/gravelly_sand_d.jpg",
+    "tex/gravelly_sand_n.jpg",
+    "tex/gravelly_sand_r.jpg"
+   ],
+   "bytes": 982253,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/gravelly_sand",
+   "license": "CC0"
+  },
+  "dry_ground_rocks": {
+   "kind": "tex",
+   "files": [
+    "tex/dry_ground_rocks_d.jpg",
+    "tex/dry_ground_rocks_n.jpg",
+    "tex/dry_ground_rocks_r.jpg"
+   ],
+   "bytes": 1025283,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/dry_ground_rocks",
+   "license": "CC0"
+  },
+  "boulder_01": {
+   "kind": "model",
+   "files": [
+    "models/boulder_01.glb"
+   ],
+   "bytes": 603732,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/boulder_01",
+   "license": "CC0"
+  },
+  "shrub_03": {
+   "kind": "model",
+   "files": [
+    "models/shrub_03.glb"
+   ],
+   "bytes": 90508,
+   "px": 512,
+   "source": "https://polyhaven.com/a/shrub_03",
+   "license": "CC0"
   }
  }
 }
