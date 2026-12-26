@@ -1170,6 +1170,48 @@
    "px": 512,
    "source": "https://polyhaven.com/a/shrub_03",
    "license": "CC0"
+  },
+  "cliff_side": {
+   "kind": "tex",
+   "files": [
+    "tex/cliff_side_d.jpg",
+    "tex/cliff_side_n.jpg",
+    "tex/cliff_side_r.jpg"
+   ],
+   "bytes": 643300,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/cliff_side",
+   "license": "CC0"
+  },
+  "namaqualand_boulder_04": {
+   "kind": "model",
+   "files": [
+    "models/namaqualand_boulder_04.glb"
+   ],
+   "bytes": 466792,
+   "px": 1024,
+   "source": "https://polyhaven.com/a/namaqualand_boulder_04",
+   "license": "CC0"
+  },
+  "namaqualand_stones_01": {
+   "kind": "model",
+   "files": [
+    "models/namaqualand_stones_01.glb"
+   ],
+   "bytes": 160464,
+   "px": 512,
+   "source": "https://polyhaven.com/a/namaqualand_stones_01",
+   "license": "CC0"
+  },
+  "dry_branches_medium_01": {
+   "kind": "model",
+   "files": [
+    "models/dry_branches_medium_01.glb"
+   ],
+   "bytes": 210340,
+   "px": 512,
+   "source": "https://polyhaven.com/a/dry_branches_medium_01",
+   "license": "CC0"
   }
  }
 }
