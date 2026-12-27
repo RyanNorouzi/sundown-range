@@ -2,7 +2,7 @@
 
 A browser game built with Three.js. Play it at **https://ryannorouzi.github.io/sundown-range/**
 
-Works best in desktop Chrome with a mouse and keyboard. Click "Enter the Range" to start.
+Works best in desktop Chrome with a mouse and keyboard. Click "Wake up in Ashford" to start. The first load takes a minute or two while your graphics card gets everything ready; later loads are quicker.
 
 ## Co-op
 
