@@ -1,0 +1,573 @@
+{
+ "note": "Made by dev/surfaces-pack.py. Every photograph is CC0 (public domain) from ambientcg.com or polyhaven.com; surfaces with no source are drawn by the script.",
+ "files": {
+  "surfaces.bin": 4545446
+ },
+ "surfaces": {
+  "plain": {
+   "bytes": 75420,
+   "from": {
+    "PaintedPlaster017": {
+     "source": "https://ambientcg.com/view?id=PaintedPlaster017",
+     "licence": "CC0"
+    }
+   }
+  },
+  "paint": {
+   "bytes": 68616,
+   "from": {
+    "Paint004": {
+     "source": "https://ambientcg.com/view?id=Paint004",
+     "licence": "CC0"
+    }
+   }
+  },
+  "gloss": {
+   "bytes": 65476,
+   "from": {
+    "Plastic013B": {
+     "source": "https://ambientcg.com/view?id=Plastic013B",
+     "licence": "CC0"
+    }
+   }
+  },
+  "plastic": {
+   "bytes": 50072,
+   "from": {
+    "Plastic018A": {
+     "source": "https://ambientcg.com/view?id=Plastic018A",
+     "licence": "CC0"
+    }
+   }
+  },
+  "rubber": {
+   "bytes": 159166,
+   "from": {
+    "Rubber004": {
+     "source": "https://ambientcg.com/view?id=Rubber004",
+     "licence": "CC0"
+    }
+   }
+  },
+  "metal": {
+   "bytes": 28526,
+   "from": {
+    "Metal061A": {
+     "source": "https://ambientcg.com/view?id=Metal061A",
+     "licence": "CC0"
+    }
+   }
+  },
+  "brushed": {
+   "bytes": 41872,
+   "from": {
+    "Metal009": {
+     "source": "https://ambientcg.com/view?id=Metal009",
+     "licence": "CC0"
+    }
+   }
+  },
+  "chrome": {
+   "bytes": 5936,
+   "from": {}
+  },
+  "rust": {
+   "bytes": 109140,
+   "from": {
+    "Rust005": {
+     "source": "https://ambientcg.com/view?id=Rust005",
+     "licence": "CC0"
+    }
+   }
+  },
+  "galv": {
+   "bytes": 68510,
+   "from": {
+    "Metal037": {
+     "source": "https://ambientcg.com/view?id=Metal037",
+     "licence": "CC0"
+    }
+   }
+  },
+  "concrete": {
+   "bytes": 44102,
+   "from": {
+    "Concrete031": {
+     "source": "https://ambientcg.com/view?id=Concrete031",
+     "licence": "CC0"
+    },
+    "Concrete034": {
+     "source": "https://ambientcg.com/view?id=Concrete034",
+     "licence": "CC0"
+    }
+   }
+  },
+  "slab": {
+   "bytes": 17444,
+   "from": {
+    "Concrete034": {
+     "source": "https://ambientcg.com/view?id=Concrete034",
+     "licence": "CC0"
+    }
+   }
+  },
+  "brick": {
+   "bytes": 73468,
+   "from": {
+    "Bricks101": {
+     "source": "https://ambientcg.com/view?id=Bricks101",
+     "licence": "CC0"
+    }
+   }
+  },
+  "block": {
+   "bytes": 41072,
+   "from": {
+    "Bricks066": {
+     "source": "https://ambientcg.com/view?id=Bricks066",
+     "licence": "CC0"
+    }
+   }
+  },
+  "stone": {
+   "bytes": 9976,
+   "from": {
+    "sandstone_blocks_08": {
+     "source": "https://polyhaven.com/a/sandstone_blocks_08",
+     "licence": "CC0"
+    }
+   }
+  },
+  "marble": {
+   "bytes": 72436,
+   "from": {
+    "Marble012": {
+     "source": "https://ambientcg.com/view?id=Marble012",
+     "licence": "CC0"
+    }
+   }
+  },
+  "terrazzo": {
+   "bytes": 72952,
+   "from": {
+    "Terrazzo012": {
+     "source": "https://ambientcg.com/view?id=Terrazzo012",
+     "licence": "CC0"
+    }
+   }
+  },
+  "plaster": {
+   "bytes": 93572,
+   "from": {
+    "Plaster002": {
+     "source": "https://ambientcg.com/view?id=Plaster002",
+     "licence": "CC0"
+    }
+   }
+  },
+  "stucco": {
+   "bytes": 99084,
+   "from": {
+    "white_stucco_02": {
+     "source": "https://polyhaven.com/a/white_stucco_02",
+     "licence": "CC0"
+    }
+   }
+  },
+  "cladding": {
+   "bytes": 4446,
+   "from": {
+    "Metal061A": {
+     "source": "https://ambientcg.com/view?id=Metal061A",
+     "licence": "CC0"
+    }
+   }
+  },
+  "asphalt": {
+   "bytes": 147972,
+   "from": {
+    "Asphalt031": {
+     "source": "https://ambientcg.com/view?id=Asphalt031",
+     "licence": "CC0"
+    },
+    "Asphalt022": {
+     "source": "https://ambientcg.com/view?id=Asphalt022",
+     "licence": "CC0"
+    }
+   }
+  },
+  "paving": {
+   "bytes": 31024,
+   "from": {
+    "PavingStones136": {
+     "source": "https://ambientcg.com/view?id=PavingStones136",
+     "licence": "CC0"
+    }
+   }
+  },
+  "cobble": {
+   "bytes": 117268,
+   "from": {
+    "PavingStones070": {
+     "source": "https://ambientcg.com/view?id=PavingStones070",
+     "licence": "CC0"
+    }
+   }
+  },
+  "kerb": {
+   "bytes": 171538,
+   "from": {
+    "Granite002A": {
+     "source": "https://ambientcg.com/view?id=Granite002A",
+     "licence": "CC0"
+    }
+   }
+  },
+  "gravel": {
+   "bytes": 133052,
+   "from": {
+    "Gravel022": {
+     "source": "https://ambientcg.com/view?id=Gravel022",
+     "licence": "CC0"
+    }
+   }
+  },
+  "dirt": {
+   "bytes": 92194,
+   "from": {
+    "Ground103": {
+     "source": "https://ambientcg.com/view?id=Ground103",
+     "licence": "CC0"
+    }
+   }
+  },
+  "grass": {
+   "bytes": 181828,
+   "from": {
+    "Grass001": {
+     "source": "https://ambientcg.com/view?id=Grass001",
+     "licence": "CC0"
+    }
+   }
+  },
+  "sand": {
+   "bytes": 35154,
+   "from": {
+    "Ground080": {
+     "source": "https://ambientcg.com/view?id=Ground080",
+     "licence": "CC0"
+    }
+   }
+  },
+  "wood": {
+   "bytes": 63350,
+   "from": {
+    "Wood049": {
+     "source": "https://ambientcg.com/view?id=Wood049",
+     "licence": "CC0"
+    }
+   }
+  },
+  "planks": {
+   "bytes": 39330,
+   "from": {
+    "Planks021": {
+     "source": "https://ambientcg.com/view?id=Planks021",
+     "licence": "CC0"
+    }
+   }
+  },
+  "parquet": {
+   "bytes": 68466,
+   "from": {
+    "WoodFloor051": {
+     "source": "https://ambientcg.com/view?id=WoodFloor051",
+     "licence": "CC0"
+    }
+   }
+  },
+  "ply": {
+   "bytes": 122438,
+   "from": {
+    "plywood": {
+     "source": "https://polyhaven.com/a/plywood",
+     "licence": "CC0"
+    }
+   }
+  },
+  "tiles": {
+   "bytes": 13562,
+   "from": {
+    "Marble005": {
+     "source": "https://ambientcg.com/view?id=Marble005",
+     "licence": "CC0"
+    }
+   }
+  },
+  "tilesBig": {
+   "bytes": 10654,
+   "from": {
+    "Marble004": {
+     "source": "https://ambientcg.com/view?id=Marble004",
+     "licence": "CC0"
+    }
+   }
+  },
+  "vinyl": {
+   "bytes": 19894,
+   "from": {}
+  },
+  "carpet": {
+   "bytes": 246412,
+   "from": {
+    "Carpet012": {
+     "source": "https://ambientcg.com/view?id=Carpet012",
+     "licence": "CC0"
+    }
+   }
+  },
+  "ceiling": {
+   "bytes": 43292,
+   "from": {}
+  },
+  "fabric": {
+   "bytes": 133592,
+   "from": {
+    "Fabric061": {
+     "source": "https://ambientcg.com/view?id=Fabric061",
+     "licence": "CC0"
+    }
+   }
+  },
+  "leather": {
+   "bytes": 171192,
+   "from": {
+    "Leather028": {
+     "source": "https://ambientcg.com/view?id=Leather028",
+     "licence": "CC0"
+    }
+   }
+  },
+  "foam": {
+   "bytes": 67754,
+   "from": {}
+  },
+  "paper": {
+   "bytes": 94030,
+   "from": {
+    "Paper001": {
+     "source": "https://ambientcg.com/view?id=Paper001",
+     "licence": "CC0"
+    }
+   }
+  },
+  "card": {
+   "bytes": 20208,
+   "from": {
+    "Cardboard002": {
+     "source": "https://ambientcg.com/view?id=Cardboard002",
+     "licence": "CC0"
+    }
+   }
+  },
+  "rooftile": {
+   "bytes": 69314,
+   "from": {
+    "clay_roof_tiles_02": {
+     "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+     "licence": "CC0"
+    }
+   }
+  },
+  "rooffelt": {
+   "bytes": 142574,
+   "from": {
+    "Asphalt031": {
+     "source": "https://ambientcg.com/view?id=Asphalt031",
+     "licence": "CC0"
+    }
+   }
+  },
+  "bark": {
+   "bytes": 138252,
+   "from": {
+    "Bark001": {
+     "source": "https://ambientcg.com/view?id=Bark001",
+     "licence": "CC0"
+    }
+   }
+  },
+  "leaf": {
+   "bytes": 86920,
+   "from": {
+    "Leaf001": {
+     "source": "https://ambientcg.com/view?id=Leaf001",
+     "licence": "CC0"
+    }
+   }
+  },
+  "shingle": {
+   "bytes": 99048,
+   "from": {
+    "grey_roof_01": {
+     "source": "https://polyhaven.com/a/grey_roof_01",
+     "licence": "CC0"
+    }
+   }
+  },
+  "mulch": {
+   "bytes": 169082,
+   "from": {
+    "Ground048": {
+     "source": "https://ambientcg.com/view?id=Ground048",
+     "licence": "CC0"
+    }
+   }
+  },
+  "corrugated": {
+   "bytes": 17888,
+   "from": {
+    "CorrugatedSteel005": {
+     "source": "https://ambientcg.com/view?id=CorrugatedSteel005",
+     "licence": "CC0"
+    }
+   }
+  },
+  "sprayA": {
+   "bytes": 30974,
+   "from": {
+    "LeafSet024": {
+     "source": "https://ambientcg.com/view?id=LeafSet024",
+     "licence": "CC0"
+    },
+    "LeafSet016": {
+     "source": "https://ambientcg.com/view?id=LeafSet016",
+     "licence": "CC0"
+    }
+   }
+  },
+  "sprayB": {
+   "bytes": 43832,
+   "from": {
+    "LeafSet002": {
+     "source": "https://ambientcg.com/view?id=LeafSet002",
+     "licence": "CC0"
+    },
+    "LeafSet013": {
+     "source": "https://ambientcg.com/view?id=LeafSet013",
+     "licence": "CC0"
+    }
+   }
+  },
+  "sprayC": {
+   "bytes": 72324,
+   "from": {
+    "LeafSet019": {
+     "source": "https://ambientcg.com/view?id=LeafSet019",
+     "licence": "CC0"
+    }
+   }
+  },
+  "sprayD": {
+   "bytes": 100384,
+   "from": {
+    "LeafSet024": {
+     "source": "https://ambientcg.com/view?id=LeafSet024",
+     "licence": "CC0"
+    },
+    "LeafSet016": {
+     "source": "https://ambientcg.com/view?id=LeafSet016",
+     "licence": "CC0"
+    },
+    "LeafSet002": {
+     "source": "https://ambientcg.com/view?id=LeafSet002",
+     "licence": "CC0"
+    },
+    "LeafSet013": {
+     "source": "https://ambientcg.com/view?id=LeafSet013",
+     "licence": "CC0"
+    },
+    "LeafSet019": {
+     "source": "https://ambientcg.com/view?id=LeafSet019",
+     "licence": "CC0"
+    }
+   }
+  },
+  "rooms0": {
+   "bytes": 25720,
+   "from": {
+    "hotel_room": {
+     "source": "https://polyhaven.com/a/hotel_room",
+     "licence": "CC0"
+    },
+    "anniversary_lounge": {
+     "source": "https://polyhaven.com/a/anniversary_lounge",
+     "licence": "CC0"
+    },
+    "lythwood_room": {
+     "source": "https://polyhaven.com/a/lythwood_room",
+     "licence": "CC0"
+    },
+    "reading_room": {
+     "source": "https://polyhaven.com/a/reading_room",
+     "licence": "CC0"
+    }
+   }
+  },
+  "rooms1": {
+   "bytes": 43566,
+   "from": {
+    "poly_haven_studio": {
+     "source": "https://polyhaven.com/a/poly_haven_studio",
+     "licence": "CC0"
+    },
+    "hospital_room_2": {
+     "source": "https://polyhaven.com/a/hospital_room_2",
+     "licence": "CC0"
+    }
+   }
+  },
+  "rooms2": {
+   "bytes": 42156,
+   "from": {
+    "comfy_cafe": {
+     "source": "https://polyhaven.com/a/comfy_cafe",
+     "licence": "CC0"
+    },
+    "decor_shop": {
+     "source": "https://polyhaven.com/a/decor_shop",
+     "licence": "CC0"
+    },
+    "gear_store": {
+     "source": "https://polyhaven.com/a/gear_store",
+     "licence": "CC0"
+    }
+   }
+  },
+  "rooms3": {
+   "bytes": 58796,
+   "from": {
+    "machine_shop_01": {
+     "source": "https://polyhaven.com/a/machine_shop_01",
+     "licence": "CC0"
+    },
+    "machine_shop_02": {
+     "source": "https://polyhaven.com/a/machine_shop_02",
+     "licence": "CC0"
+    },
+    "small_workshop": {
+     "source": "https://polyhaven.com/a/small_workshop",
+     "licence": "CC0"
+    },
+    "empty_warehouse_01": {
+     "source": "https://polyhaven.com/a/empty_warehouse_01",
+     "licence": "CC0"
+    }
+   }
+  },
+  "grime": {
+   "bytes": 176950,
+   "from": {}
+  }
+ }
+}
