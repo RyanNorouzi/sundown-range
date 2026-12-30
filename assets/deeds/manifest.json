@@ -1,0 +1,72 @@
+{
+ "photos.jpg": {
+  "size": [
+   1440,
+   600
+  ],
+  "licence": "own work: screenshots of this game",
+  "made with": "tests/civic/photos.py",
+  "cells": [
+   {
+    "id": "lockup",
+    "cell": [
+     0,
+     0,
+     480,
+     300
+    ],
+    "from": "civic-dlock-row.jpg, taken in the game"
+   },
+   {
+    "id": "shop",
+    "cell": [
+     480,
+     0,
+     480,
+     300
+    ],
+    "from": "civic-dshop-sale.jpg, taken in the game"
+   },
+   {
+    "id": "flat",
+    "cell": [
+     960,
+     0,
+     480,
+     300
+    ],
+    "from": "civic-dflat-bed.jpg, taken in the game"
+   },
+   {
+    "id": "ranch",
+    "cell": [
+     0,
+     300,
+     480,
+     300
+    ],
+    "from": "civic-dh-ranch-photo.jpg, taken in the game"
+   },
+   {
+    "id": "terrace",
+    "cell": [
+     480,
+     300,
+     480,
+     300
+    ],
+    "from": "civic-dh-terrace-photo.jpg, taken in the game"
+   },
+   {
+    "id": "villa",
+    "cell": [
+     960,
+     300,
+     480,
+     300
+    ],
+    "from": "civic-dh-villa-photo.jpg, taken in the game"
+   }
+  ]
+ }
+}
